@@ -1,0 +1,11 @@
+OrderID,Product,Category,Quantity,Price,Customer,Feedback
+101,Notebook,Stationery,5,50,John Doe,Good
+102,,Stationery,3,30,Jane Smith,Excellent
+103,Pen,Stationery,,10,Mike Brown,Average
+104,Stapler,Stationery,2,,Anna White,
+105,Notebook,Stationery,1,50,,Good
+106,Headphones,Electronics,2,500,Sam Lee,Excellent
+107,Mouse,Electronics,3,200,Linda Ray,
+108,Keyboard,Electronics,,300,David Kim,Bad
+109,Chair,Furniture,1,150,Emma Stone,Good
+110,Desk,Furniture,2,,Robert Green,Excellent
